@@ -29,21 +29,26 @@ Apply these four educational frameworks to prevent cognitive overload:
 
   - Present the core goal and the "happy path" mechanism using everyday analogies or concepts the user already knows.
   - Strip away edge cases, performance hacks, and defensive branches.
-  - End Stage 1 by explicitly stating the **Hidden Assumption** (what this simplified model pretends is true, without explaining the complex fix yet).
+  - **Zero Forward-Referencing**: Never use jargon, acronyms, or concepts that have not been defined in the current or earlier stages. Every explanation must be 100% self-contained within the vocabulary established so far.
 
 ### Step 2: Peel Back Assumptions Layer by Layer (Stages 2..N)
 
+  - End Stage 1 by explicitly stating the **Hidden Assumption** (what this simplified model pretends is true, without explaining the complex fix yet).
   - In each subsequent stage, expose one flaw caused by the previous stage's assumption and introduce the mechanism that fixes it.
   - **Prerequisite-First Rule**: Always explain the contradiction, bottleneck, or structural problem *before* naming or introducing the refined concept (for example, show why the planetary atom model fails to explain why electrons do not crash into the nucleus before introducing the electron cloud model).
-  - **Zero Forward-Referencing**: Never use jargon, acronyms, or concepts that have not been defined in the current or earlier stages. Every explanation must be 100% self-contained within the vocabulary established so far.
+  - The same **Zero Forward-Referencing** rule.
 
-### Step 3: Draw HTML Visual Diagrams
+### Step 3: Check Your Explanation
 
-  - Generate clean, self-contained HTML blocks (using inline CSS and inline `<svg>`) to illustrate the structure, state transitions, or before/after comparisons of each stage.
+  - Reread your explanation from the reader's point of view. Check that the logic flows without gaps, and imagine whether a human reader could follow it from start to finish. Revise wherever they would get lost.
+
+### Step 4: Draw HTML Visual Diagrams
+
+  - For ideas that are easier to convey with a drawing than with words, draw an HTML diagram to help the user understand.
   - Keep HTML diagrams self-contained with zero external dependencies, high contrast, clear labels, and concise annotations matching the current stage's vocabulary.
-  - When explaining multi-stage evolution, show how the diagram evolves from the simple Epitome to the constrained real-world structure.
+  - HTML diagrams are optional. Draw one only when it actually aids understanding.
 
-### Step 4: Anchor the Mental Model & Gate Depth
+### Step 5: Anchor the Mental Model & Gate Depth
 
   - Close the initial explanation with a brief 3-bullet "Panoramic Recap" that maps each stage back to the problem it solved.
   - Intentionally hold back secondary implementation details (such as low-level traversal optimizations or rare edge-case handling) in the first response. Offer a targeted follow-up prompt so the user can drill deeper only if needed.

@@ -1,40 +1,44 @@
 # Baby-learning
 
+**English** | [简体中文](README.zh-CN.md)
 
-这个SKILL用于让AI讲解复杂算法、系统实现或撰写规划文档等。它基于针对宝宝的教育经验，从极度简化的模型讲起，逐步增添复杂度，引导用户建立清晰稳固的**心智模型**。
+This skill has an AI explain complex algorithms and system implementations, or write planning documents, the way we teach young children. It starts from a drastically simplified model and adds complexity step by step, guiding the user toward a clear and solid **mental model**.
 
+The skill itself keeps no user state. The AI should learn the user's current level from what they say about themselves and from the context of the project.
 
-## 用法
-以claude code为例，在项目目录下执行：
+## Usage
+Taking Claude Code as an example, run this in your project directory:
 
 ```bash
 git clone https://github.com/lxtyin/baby-learning.git .claude/skills/baby-learning
 ```
 
-
-## 为什么需要这样一个skill
-
-人类程序员在阅读AI做的技术报告、规划文档时，常常会感到非常**疲惫**。
-
-
-这通常是因为AI输出的内容信息量过高、考虑过于全面，人类读者往往还没有建立一个稳固的心智模型，AI就开始讲边界怎么处理了。
-
-**这就像是小孩还没搞懂加减法，就开始接触负数的概念。**
-
-这个SKILL主要让AI参考下面两个理论进行教学：
-
-### 精细加工理论（Elaboration Theory）
-> 由教育心理学家查尔斯·赖格卢斯（Charles Reigeluth）在 1979 年提出，它的核心隐喻就是“变焦镜头（Zoom Lens）”。
-> 
-> 
-> 核心观点：教复杂系统时，不能从零碎的细节开始，也不能只给一个空洞的抽象大纲。第一步必须先给出一个“缩影（Epitome）”——即去掉所有特殊情况，但依然能跑通、有完整业务意义的最简版本。
-> 
-> 
-> 进阶方式：等学习者在大脑里建立了这个“缩影”的心智模型后，再像调焦一样，一层层叠加条件、例外和边界情况，而且每次叠加新细节后，都要能随时“缩回”全景，确认这个细节在整体中的位置。
+Example prompt:
+```
+Use baby-learning to explain UE5's Nanite system to me. Assume I understand simple static LOD.
+```
+Telling the AI what you already know lets it start the explanation from a more suitable point.
 
 
-### “给孩子的善意谎言”（Lie-to-children）
-> 这个概念由数学家伊恩·斯图尔特和生物学家杰克·科恩提出。比如小学教“小数不能减大数”，初中教“负数”，高中教“复数”；物理先教“电子像行星一样绕核转”，大学再推翻它讲“电子云”。
-> 
-> 核心观点：为了建立稳固的初始心智模型，阶段性的“不精确”甚至“隐瞒真相”不仅是允许的，而且是必须的。因为大脑无法在还没有“主干道”概念时，同时处理 20 个异常分支。
+## Why this skill exists
 
+Human programmers often find it **exhausting** to read technical reports and planning documents written by AI.
+
+This is usually because the output is too dense and tries to cover everything. The reader has not yet built a solid mental model, and the AI is already explaining how the edge cases are handled.
+
+**It is like introducing negative numbers to a child who has not yet figured out addition and subtraction.**
+
+The skill has the AI teach according to the two theories below.
+
+### Elaboration Theory
+> Proposed by educational psychologist Charles Reigeluth in 1979. Its central metaphor is the "zoom lens".
+>
+> Core idea: when teaching a complex system, you cannot start from scattered details, and you cannot hand over a hollow abstract outline either. The first step must be an "epitome": the simplest version that drops every special case yet still works end to end and is meaningful as a whole.
+>
+> Going deeper: once the learner has a mental model of this epitome, add conditions, exceptions and edge cases one layer at a time, like adjusting the focus of a lens. After each new detail, zoom back out to the full picture and confirm where that detail sits in the whole.
+
+
+### Lie-to-children
+> The concept was introduced by mathematician Ian Stewart and biologist Jack Cohen. Elementary school teaches "you cannot subtract a larger number from a smaller one", middle school teaches negative numbers, and high school teaches complex numbers. Physics first teaches that "electrons orbit the nucleus like planets", then university overturns that with the electron cloud.
+>
+> Core idea: to build a solid initial mental model, being imprecise for a while, or even withholding the truth, is not just allowed but necessary. The brain cannot handle 20 exception branches at once before it has the concept of the main road.
